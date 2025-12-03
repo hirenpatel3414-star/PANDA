@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Panda Agent</string>
+    <string name="accessibility_service_description">Panda AI Agent Accessibility Service. Allows the agent to interact with other apps.</string>
+    <string name="enable_service">Enable Panda Service</string>
+    <string name="service_not_enabled">Accessibility Service is NOT enabled. Please enable it to use Panda.</string>
+    <string name="service_enabled">Accessibility Service is ENABLED. Panda is ready.</string>
+    <string name="grant_access">Grant Access</string>
+</resources>
