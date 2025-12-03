@@ -1,0 +1,4 @@
+# Linux script
+gradlew text eol=lf
+# Windows script
+gradlew.bat text eol=crlf
